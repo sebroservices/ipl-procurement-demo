@@ -1,11 +1,11 @@
 {
-  "name": "IPL Materials – Site Manager",
-  "short_name": "IPL Materials",
-  "description": "Material requests, deliveries and buying programme for site managers.",
-  "start_url": "./index.html#/site/request",
+  "name": "IPL Pre-Con Operations",
+  "short_name": "IPL Pre-Con",
+  "description": "Design management, specialist material intelligence and manufacturer quotation management.",
+  "start_url": "./index.html#/",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#F3F4F6",
   "theme_color": "#1C2128",
   "icons": [
